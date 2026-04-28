@@ -1,11 +1,13 @@
-Resource(shader, "res://unlit.glsl") : shader;
-Resource(texture, "res://david_crate.jpg") : albedo;
+Resource(shader, "res://simple_lit.glsl") : shader;
+Resource(texture, "res://frontface_backface.png") : ffbf;
 
 Shader(resource = @shader);
 Culling(mode = NONE);
 
-Texture(binding = "albedo", resource = @albedo, filter = NEAREST);
+Texture(binding = "backface_image", resource = @ffbf, filter = NEAREST);
 Uniform()
 {
-    vec4("material_colour", [ 1, 1, 1, 1 ]);
+    vec4("shading_colour_a", [ 0.949, 0.553, 0.027, 1 ]);
+    vec4("shading_colour_b", [ 0.212, 0.071, 0.310, 1 ]);
+    float("backface_highlight", 1.0);
 };

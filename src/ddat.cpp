@@ -2,11 +2,11 @@
 
 void Generator::step()
 {
-    // TODO: pick a random cell in the active cell list
-    // TODO: choose a neighbour of it to grow into, which doesn't already exist (V flag is not set)
-    // TODO: for each neighbour, if that neighbour is present, set the visited flag for ourselves within that neighbour AND set the visited flag for that neighbour within ourselves
-    // TODO: if any of those neighbours or ourselves is now saturated (all V set) remove it from the active cell map
-    // TODO: calculate the position of the new cell and its corners
-    // TODO: evaluate the new cell for whether it is occupied
-    // TODO: if the cell is occupied, compute the vertex position and create it, and add ourselves to the occupied cell map
+    // TODO: pick a growable face, remove it from the list
+    // TODO: calculate the position of the new corner, based on the existing vertices and the growth direction
+    // TODO: check if the vertex already exists!!!!
+    // TODO: evaluate the function at the new vertex
+    // TODO: check the state of all the vertices relative to the threshold
+    // TODO: depending on the state, create a new vertex
+    // TODO: if a new vertex was created, add the three new growable faces to the list
 }
